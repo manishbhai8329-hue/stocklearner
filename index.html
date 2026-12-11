@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000000">
+
+  <title>Stock Lerner</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .profile-img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin: 20px auto;
+      display: block;
+    }
+
+    .main-heading {
+      background: #fff;
+      color: #000;
+      padding: 20px;
+      border-radius: 40px;
+      font-size: 22px;
+      font-weight: 700;
+      margin: 20px 0;
+    }
+
+    .telegram-btn {
+      display: inline-block;
+      background: #0264e4;
+      color: #fff;
+      font-weight: 700;
+      padding: 15px 30px;
+      border-radius: 10px;
+      text-decoration: none;
+      margin: 20px 0;
+      box-shadow: 0 5px 0 #005aad;
+      transition: .2s ease;
+    }
+
+    .telegram-btn:hover {
+      transform: translateY(2px);
+      box-shadow: 0 3px 0 #0050c8;
+    }
+
+    .sub-text {
+      color: #ffd800;
+      margin: 20px 0;
+      font-size: 14px;
+    }
+
+    .features {
+      text-align: left;
+      margin: 20px 0;
+    }
+
+    .features li {
+      list-style: none;
+      margin: 10px 0;
+      font-size: 14px;
+    }
+
+    .features li::before {
+      content: "✔ ";
+      color: #00ff66;
+      font-weight: bold;
+    }
+
+    .divider {
+      height: 2px;
+      background: red;
+      margin: 30px 0;
+    }
+
+    .redirect {
+      margin: 8px 0 14px;
+      color: #ddd;
+      font-size: 14px;
+    }
+
+    .disclaimer {
+      font-size: 12px;
+      color: #ccc;
+      margin-top: 20px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 480px) {
+      .main-heading {
+        font-size: 18px;
+        padding: 15px;
+      }
+
+      .telegram-btn {
+        width: 100%;
+        padding: 15px;
+      }
+
+      .features {
+        font-size: 13px;
+      }
+    }
+  </style>
+
+  <!-- NEW META PIXEL -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;
+    n.push=n;
+    n.loaded=!0;
+    n.version='2.0';
+    n.queue=[];
+    t=b.createElement(e);
+    t.async=!0;
+    t.src=v;
+    s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}
+    (window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+
+    fbq('init', '4394484200815406');
+    fbq('track', 'PageView');
+  </script>
+
+  <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=4394484200815406&ev=PageView&noscript=1">
+  </noscript>
+  <!-- END META PIXEL -->
+
+</head>
+
+<body>
+
+  <main class="container">
+
+    <!-- NEW PROFILE IMAGE -->
+    <img
+      src="https://github.com/itssky72001-ui/stock/releases/download/stock/stock.lerner.jpg"
+      alt="Stock Lerner"
+      class="profile-img"
+    >
+
+    <div class="main-heading">
+      Stock Lerner – Free on Telegram
+    </div>
+
+    <!-- TELEGRAM BUTTON 1 -->
+    <a
+      href="https://t.me/+gI8HjieNtZMyOTc1"
+      class="telegram-btn"
+    >
+      🚀 JOIN TELEGRAM FREE
+    </a>
+
+    <div class="sub-text">
+      Get market updates, potential trades and expert analysis straight to your phone – Absolutely Free
+    </div>
+
+    <ul class="features">
+      <li>Daily NIFTY &amp; BankNIFTY Levels</li>
+      <li>No Paid Tips – Purely Educational</li>
+      <li>Market Education &amp; Analysis</li>
+      <li>Learn About Market Risk Management</li>
+    </ul>
+
+    <div class="divider"></div>
+
+    <!-- TELEGRAM BUTTON 2 -->
+    <a
+      href="https://t.me/+gI8HjieNtZMyOTc1"
+      class="telegram-btn"
+    >
+      🚀 JOIN TELEGRAM FREE
+    </a>
+
+    <p class="redirect">
+      Redirecting in <span id="countdown">5</span> seconds...
+    </p>
+
+    <div class="disclaimer">
+      <strong>Disclaimer:</strong>
+      This channel is for educational and informational purposes only.
+      We do not provide investment advice or guaranteed returns.
+      Trading in the stock market involves risk.
+      Please consult your financial advisor before making any investment decisions.
+    </div>
+
+  </main>
+
+  <!-- 5 SECOND AUTO REDIRECT -->
+  <script>
+    (function () {
+      let seconds = 5;
+
+      const countdown = document.getElementById('countdown');
+
+      const timer = setInterval(function () {
+
+        seconds--;
+
+        countdown.textContent = seconds;
+
+        if (seconds <= 0) {
+          clearInterval(timer);
+
+          window.location.href =
+            'https://t.me/+gI8HjieNtZMyOTc1';
+        }
+
+      }, 1000);
+    })();
+  </script>
+
+</body>
+</html>
